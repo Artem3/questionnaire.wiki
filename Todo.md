@@ -1,0 +1,14 @@
+### TODO list:
+
+* Create new components(pages) and add them to the navbar.<br> **Lists**(with badge on it), **Import/Export**.
+* Display a list of existing questionnaires on a new page.
+* A badge should display numbers of existing question lists stored in local storage.
+* Pages responsiveness
+* UA, EN, RUS languages would be nice to have. Depends on the local browser/system language
+* Ability to export existing questionnaires to a txt file.
+* Ability to import questionnaires from the file into your local storage and run them.
+* Refactor way how to expected answer compares with given. Ignore case, trim spaces, and punctuation.
+* Minor styles fix( hamburger menu, result table, vertical scroll bar)
+
+    
+    
