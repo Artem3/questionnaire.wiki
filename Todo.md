@@ -8,7 +8,7 @@
 * Ability to export existing questionnaires to a txt file.
 * Ability to import questionnaires from the file into your local storage and run them.
 * Refactor way how to expected answer compares with given. Ignore case, trim spaces, and punctuation.
-* Minor styles fix( hamburger menu, result table, vertical scroll bar)
+* Minor styles fix( hamburger menu, result table, vertical scroll bar, vertical align row number at new questionary page)
 
     
     
