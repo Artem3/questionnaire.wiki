@@ -1,8 +1,8 @@
 ### TODO list:
 
-* Create new components(pages) and add them to the navbar.<br> **Lists**(with badge on it), **Import/Export**.
-* Display a list of existing questionnaires on a new page.
-* A badge should display numbers of existing question lists stored in local storage.
+* Create new components(pages) and add them to the navbar.<br> <s>**Lists**(with badge on it)</s>, **Import/Export**.
+* <s>Display a list of existing questionnaires on a new page.</s>
+* <s>A badge should display numbers of existing question lists stored in local storage.</s>
 * Pages responsiveness
 * UA, EN, RUS languages would be nice to have. Depends on the local browser/system language
 * Ability to export existing questionnaires to a txt file.
