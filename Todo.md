@@ -1,6 +1,6 @@
 ### TODO list:
 
-* Create new components(pages) and add them to the navbar.<br> <s>**Lists**(with badge on it)</s>, **Import/Export**.
+* <s>Create new components(pages) and add them to the navbar.**Lists**(with badge on it)</s>, **Import/Export**. 
 * <s>Display a list of existing questionnaires on a new page.</s>
 * <s>A badge should display numbers of existing question lists stored in local storage.</s>
 * Pages responsiveness
