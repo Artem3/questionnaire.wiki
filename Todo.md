@@ -5,7 +5,7 @@
 * <s>A badge should display numbers of existing question lists stored in local storage.</s>
 * Pages responsiveness
 * UA, EN, RUS languages would be nice to have. Depends on the local browser/system language
-* Ability to export existing questionnaires to a txt file.
+* <s>Ability to export existing questionnaires to a txt file.</s>
 * Ability to import questionnaires from the file into your local storage and run them.
 * Refactor way how to expected answer compares with given. Ignore case, trim spaces, and punctuation.
 * Minor styles fix( hamburger menu, result table, vertical scroll bar, vertical align row number at new questionary page)
